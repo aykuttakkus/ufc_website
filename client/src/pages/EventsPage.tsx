@@ -364,7 +364,7 @@ export default function EventsPage() {
     <section className={`${PAGE_CLASS} relative`}>
       {/* SKELETON OVERLAY - Loading state */}
       <div
-        className={`absolute inset-0 z-50 pointer-events-none transition-opacity duration-300 bg-black ${
+        className={`absolute inset-0 z-50 overflow-hidden pointer-events-none transition-opacity duration-300 bg-black ${
           loading ? "opacity-100" : "opacity-0"
         }`}
       >

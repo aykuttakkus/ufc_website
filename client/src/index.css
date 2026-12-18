@@ -4,6 +4,12 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Overscroll (rubber-band) sırasında sayfa sınırlarının dışında beyaz görünmesin */
+html,
+body {
+  background-color: #000;
+}
+
 
 /* Event kartlarındaki beyaz yazılar için hover'da soldan sağa kırmızı efekt */
 .event-text-wipe {
